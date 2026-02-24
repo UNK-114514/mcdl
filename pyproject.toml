@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcdl"
+version = "1.0.0"
+description = "A simple game downloader for Minecraft (mc)"
+readme = "README.md"
+authors = [{name = "UNK_114514", email = "unk_1919810@outlook.com"}]
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License"
+]
+requires-python = ">=3.7"
+dependencies = [
+    "requests>=2.32.0",
+    "parfive>=2.3.1",
+    "tqdm>=4.67.0"
+]
